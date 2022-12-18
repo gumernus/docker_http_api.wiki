@@ -1,8 +1,8 @@
 # listContainers()
 
-Function listContainers() lists all currently running containers to array.
+Function listContainers() lists all currently running containers.
 
-Example:
+### Example:
 ```js
 import { Docker } from "../src/index.js"
 let docker = new Docker();
@@ -10,7 +10,7 @@ let docker = new Docker();
 console.log(await docker.listContainers());
 ```
 
-Output:
+### Output:
 ```js
 [
    {
