@@ -24,6 +24,7 @@ console.log(await docker.listContainers());
 ]
 ```
 
+### Parameters:
 This function doesn't have any parameters.
 
 # clearContainers()
