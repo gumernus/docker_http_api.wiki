@@ -2,7 +2,7 @@
 
 Function listContainers() lists all currently running containers.
 
-### Example:
+### Example
 ```js
 import { Docker } from "../src/index.js"
 let docker = new Docker();
@@ -10,7 +10,7 @@ let docker = new Docker();
 console.log(await docker.listContainers());
 ```
 
-### Output:
+### Output
 ```js
 [
    {
@@ -24,7 +24,7 @@ console.log(await docker.listContainers());
 ]
 ```
 
-### Parameters:
+### Parameters
 This function doesn't have any parameters.
 
 
@@ -34,7 +34,7 @@ This function doesn't have any parameters.
 
 Function clearContainers() removes all stopped containers.
 
-### Example:
+### Example
 ```js
 import { Docker } from "../src/index.js"
 let docker = new Docker();
@@ -42,7 +42,7 @@ let docker = new Docker();
 console.log(await docker.clearContainers());
 ```
 
-### Output:
+### Output
 ```js
 {
   ContainersDeleted: [
@@ -52,7 +52,7 @@ console.log(await docker.clearContainers());
 }
 ```
 
-### Parameters:
+### Parameters
 This function doesn't have any parameters.
 
 
@@ -62,7 +62,7 @@ This function doesn't have any parameters.
 
 Function createContainer() creates new container.
 
-### Example:
+### Example
 ```js
 import { Docker } from "../src/index.js"
 let docker = new Docker();
@@ -70,7 +70,7 @@ let docker = new Docker();
 console.log(await docker.createContainer({options));
 ```
 
-### Output:
+### Output
 ```js
 {
   Id: '2bb0aec6fb613ded1fa3e3714c12a1040eeb347441267dcf4dc5353e9a35440a',
@@ -78,7 +78,7 @@ console.log(await docker.createContainer({options));
 }
 ```
 
-### Parameters:
+### Parameters
 ```js
 let options = {
 
@@ -100,7 +100,7 @@ let options = {
 
 Function startContainer() starts created container.
 
-### Example:
+### Example
 ```js
 import { Docker } from "../src/index.js"
 let docker = new Docker();
@@ -108,7 +108,7 @@ let docker = new Docker();
 await docker.startContainer(option);
 ```
 
-### Parameters:
+### Parameters
 ```js
 let option = "f1fa5149137662e7812fcfd934104a4d28870ee2a4979b79901badd9ab9c3d1f" // id of the created container 
 ```
