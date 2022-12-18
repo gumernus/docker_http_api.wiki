@@ -27,4 +27,4 @@ Import docker_http_api to your code. (Your project must be ES6)
 import { Docker } from "../docker_http_api/src/index.js"
 const docker = new Docker();
 ```
-If the code above runs without errors, you can start using the functions.
+If the code above runs without errors, you can start using the [functions](https://github.com/gumernus/docker_http_api/wiki/Functions).
