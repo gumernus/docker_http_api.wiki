@@ -7,7 +7,7 @@ Function listContainers() lists all currently running containers.
 import { Docker } from "../src/index.js"
 let docker = new Docker();
 
-console.log(await docker.listContainers());
+await docker.listContainers();
 ```
 
 ### Output
@@ -39,7 +39,7 @@ Function clearContainers() removes all stopped containers.
 import { Docker } from "../src/index.js"
 let docker = new Docker();
 
-console.log(await docker.clearContainers());
+await docker.clearContainers();
 ```
 
 ### Output
@@ -67,7 +67,7 @@ Function createContainer() creates new container.
 import { Docker } from "../src/index.js"
 let docker = new Docker();
 
-console.log(await docker.createContainer(options));
+await docker.createContainer(options);
 ```
 
 ### Output
@@ -131,4 +131,26 @@ await docker.stopContainer(option);
 ### Parameters
 ```js
 let option = "f1fa5149137662e7812fcfd934104a4d28870ee2a4979b79901badd9ab9c3d1f" // id of the created container 
+```
+
+# renameContainer()
+
+Function renameContainer() renames created container.
+
+### Example
+```js
+import { Docker } from "../src/index.js"
+let docker = new Docker();
+
+await docker.renameContainer(options);
+```
+
+### Parameters
+```js
+let options = {
+
+   id: "f1fa5149137662e7812fcfd934104a4d28870ee2a4979b79901badd9ab9c3d1f", // id of the created container 
+   name: "new-name" // new name for the container
+
+}
 ```
