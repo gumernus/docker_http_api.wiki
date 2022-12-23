@@ -112,3 +112,23 @@ await docker.startContainer(option);
 ```js
 let option = "f1fa5149137662e7812fcfd934104a4d28870ee2a4979b79901badd9ab9c3d1f" // id of the created container 
 ```
+
+
+
+
+# stopContainer()
+
+Function stopContainer() stops created container.
+
+### Example
+```js
+import { Docker } from "../src/index.js"
+let docker = new Docker();
+
+await docker.stopContainer(option);
+```
+
+### Parameters
+```js
+let option = "f1fa5149137662e7812fcfd934104a4d28870ee2a4979b79901badd9ab9c3d1f" // id of the created container 
+```
