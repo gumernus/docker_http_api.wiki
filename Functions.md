@@ -67,7 +67,7 @@ Function createContainer() creates new container.
 import { Docker } from "../src/index.js"
 let docker = new Docker();
 
-console.log(await docker.createContainer({options});
+console.log(await docker.createContainer(options));
 ```
 
 ### Output
